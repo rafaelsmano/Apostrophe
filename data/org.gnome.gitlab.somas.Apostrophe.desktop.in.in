@@ -4,7 +4,7 @@ Name=Apostrophe
 Keywords=uberwriter;UberWriter;apostrophe;markdown;editor;
 Comment=Apostrophe, a simple and distraction free Markdown Editor
 Categories=GNOME;GTK;Office;
-Exec=apostrophe %U
+Exec=env WEBKIT_DISABLE_COMPOSITING_MODE=1 LIBGL_ALWAYS_SOFTWARE=1 apostrophe %U
 Icon=@icon@
 Terminal=false
 Type=Application
